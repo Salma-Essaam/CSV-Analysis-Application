@@ -2,8 +2,10 @@
 
 A simple Python application built with **Tkinter** that allows users to analyze and explore CSV files interactively.
 
-## Screenshots
+### App Interface
 ![App Interface](Screenshots/Home-Page.png)
+
+### CSV Output Example
 ![CSV Output Example](Screenshots/Output-Page.png)
 
 ## Features
